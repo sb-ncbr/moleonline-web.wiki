@@ -1,0 +1,54 @@
+
+              ![obrázok](https://github.com/user-attachments/assets/06ad7515-cc92-4c71-9a12-fd2f5f618584)
+
+# Overview
+
+**[MOLEonline](https://mole.upol.cz/online/)** web interface provides direct access to MOLE functionality and enables online and easy-to-use interactive channel analysis.
+
+## MOLEonline Features
+**Channel calculation**
+* Tunnels from the starting point to the surface or any other end point
+* Automatic transmembrane Pores
+* Help form with integrated submission for easier support
+
+**Input**
+* PDB and mmCIF files
+* PDBe integration
+* [PatternQuery](https://webchem.ncbr.muni.cz/Platform/PatternQuery) language support (ignore residues, start points)
+
+**Parameters of calculation**
+* Automatic starting points from cavities in 3D structure - Origin points
+* Selection of starting/end points in sequence, residue selection, or XYZ point
+* Selection of end points (It is possible to compute tunnels to only one user-specified exit)
+* Several weight functions for computing tunnels (Length, Voronoi scale weight functions)
+* Computation of "User Pores" now works for any cavity, not just the "surface"
+* Selection of end points with Ctrl+left click
+
+**Pore mode**
+* Enhancement of transmembrane pore calculations with the use of the OPM database or MEMEMBED program
+* Visualization of membrane region
+
+**Visualization**
+* Mol* viewer for visualization of structure
+* Colouring of channels based on physicochemical properties
+* Layered Channel profile with physicochemical properties and residue lists
+* Multiple layers can be selected/deselected to show average properties and a list of residues only around important areas of the channel
+* Connectivity to [ChannelsDB](http://ncbr.muni.cz/ChannelsDB/)
+* 2D diagrams of secondary structures using [2DProts](https://2dprots.ncbr.muni.cz/)
+
+**Properties of channels**
+* Geometrical properties
+   * Length, Radius, Free Radius and BRadius
+* Physicochemical properties
+   * Charge, Mutability, Polarity, Hydropathy, Hydrophobicity, Lipophilicity, Water solubility
+
+**Export of results**
+* Export your result in mmCIF formate
+* Properties of channels - CSV, XML, JSON
+* Channel profile in PNG or SVG format
+* Output visualization to PyMOL, VMD, and Chimera.
+* PDF report or within ZIP archive
+* User contributions to ChannelsDB annotations
+
+
+
