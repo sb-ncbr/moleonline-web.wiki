@@ -1,12 +1,12 @@
 
-![obrázok](https://github.com/user-attachments/assets/06ad7515-cc92-4c71-9a12-fd2f5f618584)
+![obrázok](https://github.com/user-attachments/assets/ceada3bc-cb14-4b2f-a2b4-ef1a773826df)
 
 
 # Overview
 
 **[MOLEonline](https://mole.upol.cz/online/)** web interface provides direct access to MOLE functionality and enables online and easy-to-use interactive channel analysis.
 
-## MOLEonline Features
+# MOLEonline Features
 **Channel calculation**
 * Tunnels from the starting point to the surface or any other end point
 * Automatic transmembrane Pores
