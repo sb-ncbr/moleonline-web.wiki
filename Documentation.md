@@ -1,6 +1,4 @@
-# Documentation
-
-## General interface
+# General interface
 
 The interface is structured with the following components.
 On the left, you can find a panel where switching between the Compute and Channels panels is possible. In the compute panel, you can switch the submission settings to Pore mode and Channels mode.
@@ -79,7 +77,7 @@ Overall results for all considered channels are also summarised in Channels prop
 
 Figure xx: Channel profile and channels properties of tunnel.
 
-## Submissions
+# Submissions
 
 Each job has a random job ID to ensure private access.
 
@@ -89,7 +87,7 @@ The user can compare their own results with the annotated channels deposited in 
 
 The user can also send the results as input for channel annotation to ChannelsDB using a simple form available at the top panel of the page.
 
-## Export of results
+# Export of results
 
 Results can be downloaded in various formats:
 * macromolecule and channels in mmCIF format
