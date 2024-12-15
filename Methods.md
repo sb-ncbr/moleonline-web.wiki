@@ -85,7 +85,7 @@ When the tunnel is computed, the set of amino acids (side chains) lining the cha
 
    * According to the hydrophobicity value, the most hydrophilic amino acid is GLU (-1.140), and ILE (1.810) is the most hydrophobic. 	
 
-* **Polarity** is calculated as an average of amino acid polarities assigned according to the method of Zimmerman et al. [[Zimmerman1968](https://doi.org/10.1016/0022-5193(68)90069-6))]. 
+* **Polarity** is calculated as an average of amino acid polarities assigned according to the method of Zimmerman et al. [[Zimmerman1968](https://doi.org/10.1016/0022-5193(68)90069-6)]. 
 
    * Polarity ranges from completely nonpolar amino acids (ALA, GLY = 0.00) through polar residues (e.g. SER = 1.67) towards charged residues (GLU = 49.90, ARG = 52.00). 	
 
