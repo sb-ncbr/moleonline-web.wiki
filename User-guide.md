@@ -1,52 +1,87 @@
 # Initialisation 
-The Initialisation Panel is located on the Home page, enabling the user to upload the structure to MOLEonline. 
+The Initialisation Panel (see Figure 1) is located on the Home page, enabling the user to upload the structure to MOLEonline. 
 
-![moleonline_Initialisation](https://github.com/user-attachments/assets/3c82c7a0-5a59-4c82-9a96-62e7be8f4f3a)
+* **PDBID** - access the structure directly from the Protein Data Bank in Europe using the [CoordinateServer](http://www.ebi.ac.uk/pdbe/coordinates/) service. It is possible to import only one structure at a time. Optionally, an Assembly ID can be used to upload the targeted part of the structure.
 
-Figure 1. Initialization panel on the Home page
+* **File** - upload structure from computer files. The molecular structures can be uploaded in PDB or mmCIF formats. ZIP and GZIP archives are supported up to the maximum file size of 100 MB. For example, you can prepare structure only with chain A with removed ligand molecule. 
 
-**PDBID** - The PDBID menu is used to access the structure directly from the Protein Data Bank in Europe using the [CoordinateServer](http://www.ebi.ac.uk/pdbe/coordinates/) service. It is possible to import only one structure at a time. Optionally, an Assembly ID can be used to upload the targeted part of the structure.
+* **Last session** - access the previous session. Each session has a random ID assigned to ensure private access. 
 
-**File** - The File menu is used to upload structure from computer files. The molecular structures can be uploaded in PDB or mmCIF formats. ZIP and GZIP archives are supported up to the maximum file size of 100 MB. For example, you can prepare structure only with chain A with removed ligand molecule. 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/a1632ee4-56a7-414a-bd54-db6b869d9c76" alt="moleonline_Initialisation" width="400">
+  <p>Figure 1. Initialisation panel on the Home page</p>
+</div>
 
-**Last session** - The Last session menu is used to access the previous session. Each session has a random ID assigned to ensure private access. 
+
 
 # Submission
 
 ## MOLEonline result webpage
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/83434c9a-c04d-4f98-8463-619f48254e62" alt="moleonline_result" width="1000">
+  <p>Figure 2 – MOLEonline result webpage for PDB ID 1TQN</p>
+</div>
+
 
 ## Choosing a starting point
 
 Firstly, you can choose from the automatic starting points. Loading a structure will trigger the automatic detection procedure. Once the structure is loaded, you can click on one of these options on the Compute panel on the left side.		
-* CSA – residues from the Catalytic Site Atlas (http://www.ebi.ac.uk/thornton-srv/databases/CSA/) 				
-* Origins – either CSA Origins (green balls) or Computed origins in each cavity (blue balls) 				
-* Cofactor starting points 			
+* **CSA** – residues from the [Catalytic Site Atlas](http://www.ebi.ac.uk/thornton-srv/databases/CSA/) 				
+* **Origins** – either CSA Origins (green balls) or Computed origins in each cavity (blue balls) 				
+* **Cofactor** starting points 			
 
-Or use your own starting point:
-* Exact residue, atom or point – you can choose it directly in the structure by clicking on the position 				
-* Choose residue in the Protein Sequence 	
-* Using PatternQuery language			
-* Choose the tetrahedron on the structure's surface by clicking Ctrl + left mouse if you intend to compute pores or paths. 
+Or use your own starting point (see Figure 3):
+* Exact **residue**, **atom** or **point** – you can choose it directly in the structure by clicking on the position 				
+* Choose residue in the **Protein Sequence**	
+* Using **PatternQuery language**			
+* Choose the tetrahedron on the structure's surface by **Ctrl + left mouse** if you intend to compute pores or paths 
 
-![result](https://github.com/user-attachments/assets/718971c9-ea3c-4ade-9df0-2670c57699f1)
-_Figure xx:_
+The _Submit_ button is in the Compute panel's bottom left corner. 
 
-The submit button is situated in the bottom left corner. 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/d693071c-a3be-4f89-bedc-cc16cbc49258" alt="submit" width="400">
+  <p>Figure 3 – Interactive selection of start and end points via residues or XYZ coordinates. End point can be selected as a facet on the surface with Ctrl + left mouse click.</p>
+</div>
+
+
 
 ## Load parameters
-TODO
+
+Parameters from previous calculations can be easily reloaded. Once the channels are calculated, the submission parameters for the macromolecular structure can be exported in JSON format (see Figure 4). These parameters can be reloaded in future sessions using the _Load params_ button, enabling a new calculation to determine the channels. 
+
+The _Load params_ button is in the Compute panel's bottom left corner. 
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/cb2b4d95-9b31-4362-8b6a-1caf173aa52b" alt="Load params" width="400">
+  <p>Figure 4 – Example of settings used for submission of calculation of channels at result webpage for PDB ID 1TQN.</p>
+</div>
+
 
 # Visualisation
-Interactive channel visualisation runs in Mol* Viewer. Here, you can visualise various graphical elements, such as loaded structures or any cavities, tunnels, and pores that have been found. Additional graphical elements include the molecular surface, along with tunnel start points and tunnel exit points. Mol* Viewer allows using several representations, such as sticks, cartoons, lines, etc., to visualise the structure and the computed channels or pores. 	
+Interactive channel visualisation runs in **Mol\* Viewer**. Here, you can visualise various graphical elements, such as loaded structures or any cavities, tunnels, and pores that have been found. Additional graphical elements include the molecular surface, along with tunnel start points and tunnel exit points. Mol* Viewer allows using several representations, such as sticks, cartoons, lines, etc., to visualise the structure and the computed channels or pores. 	
 
-Channels can be coloured according to their physicochemical properties. We significantly enhance our understanding of molecular interactions by visualising these channels based on attributes such as charge and hydrophobicity.
+**Channels can be coloured** according to their physicochemical properties (see Figure 5). We significantly enhance our understanding of molecular interactions by visualising these channels based on attributes such as charge or hydrophobicity.
 
-Visualising 2D diagrams of secondary structures of domains in structures is possible using the 2DProts button on the right side. Offered diagrams visualise the relative distance between single secondary structure elements, as well as the position of amino acids that comprise each element in the sequence of the domain.
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/b1dc28a1-0fd3-454e-8447-174fbf5749a2" alt="channel_prop" width="400">
+  <p>Figure 5 – The channel is displayed with colour coding based on hydrophobicity on the results webpage for PDB ID 1K4C.</p>
+</div>
+
+It is possible to visualize 2D diagrams of secondary structures within domains using **2DProts** (see Figure 6). Offered diagrams visualise the relative distance between single secondary structure elements, as well as the position of amino acids that comprise each element in the sequence of the domain. The 2D diagram contains two types of symbols that represent secondary structures:
+
+* **Arrow**: represents a strand
+* **Bar**: represents a helix
+
+Users can view the diagram by clicking on _2DProts_ at the bottom left of the visualisation window. The diagram can be exported by clicking on _Download SVG_.
+
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/f7e676df-fe8e-41ec-9d9c-bd476a2e7ffc" alt="2Dprot_viz" width="400">
+  <p>Figure 6 – Visualization of 2D diagram computed by 2DProts on the results webpage for PDB ID 1K4C.</p>
+</div>
 
 # Export Data
 
-You can download the report of the computed channels or pores by clicking the Download Report button in several formats in the upper left corner of the visualisation window. You can choose from mmcif, Molecule, PyMol, VMD, PDB, Chimera, JSON, PDF Report or the whole report (all computed data, including structures, channel profiles and physicochemical properties) in zip format. 
+Users can download the report of the computed channels or pores by clicking the _Download_ button in several formats in the upper left corner of the visualisation window. You can choose from mmcif, Molecule, PyMol, VMD, PDB, Chimera, JSON, PDF Report or as a complete zip file containing all computed data (structures, channel profiles, and physicochemical properties) 
 
-You can also download the profile of the individual channel by clicking on the Export button next to the profile and choosing if you want to obtain the PNG or SVG. 	
-
-Export parameters for submission. TODO
+Additionally, individual channel profiles can be downloaded by clicking the _Export_ button next to the profile and selecting either PNG or SVG format.
