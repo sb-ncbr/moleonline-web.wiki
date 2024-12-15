@@ -63,7 +63,7 @@ Interactive channel visualisation runs in **Mol\* Viewer**. Here, you can visual
 **Channels can be coloured** according to their physicochemical properties (see Figure 5). We significantly enhance our understanding of molecular interactions by visualising these channels based on attributes such as charge or hydrophobicity.
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/b1dc28a1-0fd3-454e-8447-174fbf5749a2" alt="channel_prop" width="400">
+  <img src="https://github.com/user-attachments/assets/b1dc28a1-0fd3-454e-8447-174fbf5749a2" alt="channel_prop" width="1000">
   <p>Figure 5 – The channel is displayed with colour coding based on hydrophobicity on the results webpage for PDB ID 1K4C.</p>
 </div>
 
@@ -76,12 +76,12 @@ Users can view the diagram by clicking on _2DProts_ at the bottom left of the vi
 
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/f7e676df-fe8e-41ec-9d9c-bd476a2e7ffc" alt="2Dprot_viz" width="400">
+  <img src="https://github.com/user-attachments/assets/f7e676df-fe8e-41ec-9d9c-bd476a2e7ffc" alt="2Dprot_viz" width="1000">
   <p>Figure 6 – Visualization of 2D diagram computed by 2DProts on the results webpage for PDB ID 1K4C.</p>
 </div>
 
 # Export Data
 
-Users can download the report of the computed channels or pores by clicking the _Download_ button in several formats in the upper left corner of the visualisation window. You can choose from mmcif, Molecule, PyMol, VMD, PDB, Chimera, JSON, PDF Report or as a complete zip file containing all computed data (structures, channel profiles, and physicochemical properties) 
+Users can download the report of the computed channels or pores by clicking the _Download_ button in several formats in the upper left corner of the visualisation window. You can choose from **mmcif, Molecule, PyMol, VMD, PDB, Chimera, JSON, PDF Report** or as a complete **zip file** containing all computed data (structures, channel profiles, and physicochemical properties) 
 
-Additionally, individual channel profiles can be downloaded by clicking the _Export_ button next to the profile and selecting either PNG or SVG format.
+Additionally, individual channel profiles can be downloaded by clicking the _Export_ button next to the profile and selecting either **PNG** or **SVG** format.
