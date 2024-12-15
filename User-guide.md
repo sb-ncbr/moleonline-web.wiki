@@ -1,4 +1,4 @@
-# Initialisation 
+# Loading structure
 The Initialisation Panel (see Figure 1) is located on the Home page, enabling the user to upload the structure to MOLEonline. 
 
 * **PDBID** - access the structure directly from the Protein Data Bank in Europe using the [CoordinateServer](http://www.ebi.ac.uk/pdbe/coordinates/) service. It is possible to import only one structure at a time. Optionally, an Assembly ID can be used to upload the targeted part of the structure.
@@ -17,11 +17,23 @@ The Initialisation Panel (see Figure 1) is located on the Home page, enabling th
 # Submission
 
 ## MOLEonline result webpage
+
+The interface is structured with the following components. On the left, you can find a panel where switching between the Compute and Channels panels is possible. 
+
 <div align="center">
   <img src="https://github.com/user-attachments/assets/83434c9a-c04d-4f98-8463-619f48254e62" alt="moleonline_result" width="1000">
   <p>Figure 2 – MOLEonline result webpage for PDB ID 1TQN</p>
 </div>
 
+## Mode selection and Channel calculation parameters
+
+Users can switch the submission settings to **Pore mode** and **Channels mode** in the compute panel.
+
+* **Pore mode** focuses on detecting transmembrane pores using membrane positioning data from the [OPM database](http://opm.phar.umich.edu/) or the [MEMEMBED program](http://bioinfadmin.cs.ucl.ac.uk/downloads/memembed/). Parameters include the option to calculate pores only within the transmembrane region and settings tailored for β-barrel structures.
+
+* **Channels mode** enables the identification of channels and other pore types. Users can define start and end points manually or use automatic definitions. Adjustable parameters include probe radius, surface coverage, bottleneck tolerance and more. 
+
+For a comprehensive description of all parameters and options, please refer to the [Documentation](https://github.com/sb-ncbr/moleonline-web/wiki/Documentation#mode-selection-and-channel-calculation-parameters).
 
 ## Choosing a starting point
 
