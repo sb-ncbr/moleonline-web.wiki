@@ -1,6 +1,6 @@
 # Overview
 
-**[MOLEonline](https://mole.upol.cz/online/)** web interface provides direct access to MOLE functionality and enables online and easy-to-use detection and characterization of channels (pores and tunnels) within biomacromolecular structures. The web-based application enables two modes of calculation: one is dedicated to the analysis of channels, while the other is specifically designed for transmembrane pores. The tool is interconnected with other bioinformatics tools (e.g., PDBe, CSA, ChannelsDB, OPM, UniProt) to help set up and analyse acquired results. MOLEonline provides unprecedented analytics for the detection and structural characterization of channels, as well as information about their numerous physicochemical features.
+**[MOLEonline](https://moleonline.biodata.ceitec.cz/)** web interface provides direct access to MOLE functionality and enables online and easy-to-use detection and characterization of channels (pores and tunnels) within biomacromolecular structures. The web-based application enables two modes of calculation: one is dedicated to the analysis of channels, while the other is specifically designed for transmembrane pores. The tool is interconnected with other bioinformatics tools (e.g., PDBe, CSA, ChannelsDB, OPM, UniProt) to help set up and analyse acquired results. MOLEonline provides unprecedented analytics for the detection and structural characterization of channels, as well as information about their numerous physicochemical features.
 
 ## Contents
 
