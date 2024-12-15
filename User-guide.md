@@ -56,12 +56,11 @@ The _Submit_ button is in the Compute panel's bottom left corner.
 </div>
 
 
-
 ## Load parameters
 
 Parameters from previous calculations can be easily reloaded. Once the channels are calculated, the submission parameters for the macromolecular structure can be exported in JSON format (see Figure 4). These parameters can be reloaded in future sessions using the _Load params_ button, enabling a new calculation to determine the channels. 
 
-The _Load params_ button is in the Compute panel's bottom left corner. 
+The _Load params_ is in the Compute panel's bottom right corner. 
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/cb2b4d95-9b31-4362-8b6a-1caf173aa52b" alt="Load params" width="400">
