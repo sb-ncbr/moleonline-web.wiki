@@ -1,4 +1,9 @@
-# General interface
+# Initialization
+
+* Upload from the PDBe database via PDBID with Assembly ID (optional) or as a biological unit (recommended).
+* Upload PDB or mmCIF formats.
+
+# Mode selection and Channel calculation parameters
 
 The interface is structured with the following components.
 On the left, you can find a panel where switching between the Compute and Channels panels is possible. In the compute panel, you can switch the submission settings to Pore mode and Channels mode.
@@ -8,7 +13,6 @@ On the left, you can find a panel where switching between the Compute and Channe
 * Membrane region parameter - calculate pore in the transmembrane region only
 * Beta structure parameter is recommended for transmembrane regions formed by β-barrel structure
 
-![Pore_submit](https://github.com/user-attachments/assets/0a5e34d3-cdf2-44af-984e-90b6b7140cbc)
 
 **Channels mode** - identification of channels and other types of pores
 
@@ -16,7 +20,12 @@ On the left, you can find a panel where switching between the Compute and Channe
    * list of residues (selectable from sequence or 3D structure)
    * XYZ coordinates							
    * using[ PatternQuery language](http://ncbr.muni.cz/PatternQuery/)
-   * on the surface using Ctrl + left mouse click (Figure 2)
+   * on the surface using Ctrl + left mouse click (Figure 1)
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/d693071c-a3be-4f89-bedc-cc16cbc49258" alt="submit" width="400">
+  <p>Figure 3 – Interactive selection of start and end points via residues or XYZ coordinates. End point can be selected as a facet on the surface with Ctrl + left mouse click.</p>
+</div>
 
 * Automatic Start points definition in the deepest points within cavities - 
    * Origins 
