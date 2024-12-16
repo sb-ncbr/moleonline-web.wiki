@@ -38,7 +38,7 @@ For a comprehensive description of all parameters and options, please refer to t
 ## Choosing a starting point
 
 Firstly, you can choose from the automatic starting points. Loading a structure will trigger the automatic detection procedure. Once the structure is loaded, you can click on one of these options on the Compute panel on the left side.		
-* **CSA** – residues from the [Catalytic Site Atlas](http://www.ebi.ac.uk/thornton-srv/databases/CSA/) 				
+* **CSA** – residues from the [Catalytic Site Atlas](https://www.ebi.ac.uk/thornton-srv/m-csa/) 				
 * **Origins** – either CSA Origins (green balls) or Computed origins in each cavity (blue balls) 				
 * **Cofactor** starting points 			
 
