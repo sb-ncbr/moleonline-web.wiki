@@ -41,8 +41,7 @@ When the membrane region definition is finished, the pore endpoints are computed
 The computation of a 2D diagram by 2DProts can be performed using the following steps (see Figure 2). More detailed description is in [publication](https://doi.org/10.1093/bioinformatics/btab505). 
 
 1. Detection and annotation of SSEs
-2. Pre-processing of the CATH superfamily
-3. Processing of individual domains
+2. Processing of individual domains
    1. Search for cluster start domain
    2. Joining strands into sheets and generating a 2D model for each sheet
    3. Division of helices and sheets into primary and secondary
@@ -50,7 +49,7 @@ The computation of a 2D diagram by 2DProts can be performed using the following 
    5. Adjustment of angles of primary helices and sheets in the 2D diagram
    6. Adding all secondary helices and sheets into the 2D diagram
    7. Adjustment of secondary SSEs angles
-4. Drawing 2D diagrams
+3. Drawing 2D diagrams
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/a387244f-eb6d-43e1-83a8-bc2f045b7a9f" alt="2Dprots" width="500">
