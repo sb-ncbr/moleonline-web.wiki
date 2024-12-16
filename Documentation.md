@@ -8,6 +8,12 @@
 The interface is structured with the following components.
 On the left, you can find a panel where switching between the _Compute_ and _Channels panels_ is possible. In the compute panel, you can switch the submission settings to **Pore mode** and **Channels mode**.
 
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/4853feca-4eaf-42cc-a3fd-d004c60155d4" alt="submit_results" width="1000">
+  <p>Figure 1 – MOLEonline result webpage for PDB ID 1TQN.</p>
+</div>
+
 **Pore mode** - transmembrane pores
 * Membrane position from the  [Orientations of Proteins in Membranes (OPM) database](http://opm.phar.umich.edu/) or calculated with the [MEMEMBED](http://bioinfadmin.cs.ucl.ac.uk/downloads/memembed/) program
 * _Membrane region parameter_ - calculate pore in the transmembrane region only
@@ -59,7 +65,7 @@ Calculated channels are sorted according to their type in the Channel panel:
 
 Channels are further sorted according to their cavities by their lengths.
 
-Interactive **channel visualisation runs in Mol\* Viewer**.
+Interactive **channel visualisation runs in Mol\***.
 
 The **channel profile** can be seen in the bottom right corner of the webpage. Two profiles can be visualised simultaneously, showing physicochemical properties along channel length (on the x-axis):
 
