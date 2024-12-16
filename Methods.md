@@ -111,12 +111,3 @@ When the tunnel is computed, the set of amino acids (side chains) lining the cha
   <p>Figure 4. Detail of computed physicochemical properties of 1TQN. </p>
 </div>
 
-
-# Annotations
-
-You can contribute to the [ChannelsDB](http://ncbr.muni.cz/ChannelsDB/) database using the _Annotation_ button in the upper left corner of the visualization window. Annotations can be easily written in the boxes in the Annotation window, and channels can be selected from those calculated within the window (Figure 5). 
-
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/7a9679a8-635b-4101-a236-657dac26a103" alt="method_other_annotate_form" width="800">
-  <p>Figure 5. MOLEonline Annotation window for contribution to ChannelsDB database.</p>
-</div>
