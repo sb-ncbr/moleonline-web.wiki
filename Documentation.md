@@ -9,7 +9,7 @@ The interface is structured with the following components.
 On the left, you can find a panel where switching between the _Compute_ and _Channels panels_ is possible. In the compute panel, you can switch the submission settings to **Pore mode** and **Channels mode**.
 
 **Pore mode** - transmembrane pores
-* Membrane position from [the Orientations of Proteins in Membranes (OPM) database](http://opm.phar.umich.edu/) or calculated with[ the MEMEMBED program](http://bioinfadmin.cs.ucl.ac.uk/downloads/memembed/) 
+* Membrane position from the  [Orientations of Proteins in Membranes (OPM) database](http://opm.phar.umich.edu/) or calculated with the [MEMEMBED](http://bioinfadmin.cs.ucl.ac.uk/downloads/memembed/) program
 * _Membrane region parameter_ - calculate pore in the transmembrane region only
 * _Beta structure parameter_ - recommended for transmembrane regions formed by β-barrel structure
 
@@ -29,7 +29,7 @@ On the left, you can find a panel where switching between the _Compute_ and _Cha
 
 * Automatic Start points definition in the deepest points within cavities - 
    * **Origins** 
-   * CSA -residues from the[ Catalytic Site Atlas (CSA)](https://www.ebi.ac.uk/thornton-srv/databases/CSA/)
+   * CSA -residues from the [Catalytic Site Atlas (CSA)](https://www.ebi.ac.uk/thornton-srv/m-csa/)
    * Cofactor
 
 * Cavity parameters 						
