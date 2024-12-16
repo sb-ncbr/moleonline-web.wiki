@@ -21,7 +21,7 @@ The Initialisation Panel (see Figure 1) is located on the Home page, enabling th
 The interface is structured with the following components. On the left, you can find a panel where switching between the Compute and Channels panels is possible. 
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/83434c9a-c04d-4f98-8463-619f48254e62" alt="moleonline_result" width="1000">
+  <img src="https://github.com/user-attachments/assets/4853feca-4eaf-42cc-a3fd-d004c60155d4" alt="moleonline_result" width="1000">
   <p>Figure 2 – MOLEonline result webpage for PDB ID 1TQN</p>
 </div>
 
@@ -69,7 +69,7 @@ The _Load params_ is in the Compute panel's bottom right corner.
 
 
 # Visualisation
-Interactive channel visualisation runs in **Mol\* Viewer**. Here, you can visualise various graphical elements, such as loaded structures or any cavities, tunnels, and pores that have been found. Additional graphical elements include the molecular surface, along with tunnel start points and tunnel exit points. Mol* Viewer allows using several representations, such as sticks, cartoons, lines, etc., to visualise the structure and the computed channels or pores. 	
+Interactive channel visualisation runs in **Mol\***. Here, you can visualise various graphical elements, such as loaded structures or any cavities, tunnels, and pores that have been found. Additional graphical elements include the molecular surface, along with tunnel start points and tunnel exit points. Mol* allows using several representations, such as sticks, cartoons, lines, etc., to visualise the structure and the computed channels or pores. 	
 
 **Channels can be coloured** according to their physicochemical properties (see Figure 5). We significantly enhance our understanding of molecular interactions by visualising these channels based on attributes such as charge or hydrophobicity.
 
