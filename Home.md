@@ -34,7 +34,7 @@
 * Visualization of membrane region
 
 **Visualization**
-* [Mol/* Viewer](https://molstar.org/ for visualization of structure
+* [Mol* Viewer](https://molstar.org/) for visualization of structure
 * Colouring of channels based on physicochemical properties
 * Layered Channel profile with physicochemical properties and residue lists
 * Multiple layers can be selected/deselected to show average properties and a list of residues only around important areas of the channel
