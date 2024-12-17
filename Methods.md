@@ -31,9 +31,9 @@ Pores are calculated differently than channels in the classical MOLE computation
 1. finding of membrane region and
 2. calculation of the pore.
 
-The pore computation starts with defining the membrane region of the molecule. Firstly, MOLE is trying to find the structure of Orientations of Proteins in Membranes - [OPM database](http://opm.phar.umich.edu/) [[Lomize2006](https://doi.org/10.1093/bioinformatics/btk023)]. 	
+The pore computation starts with defining the membrane region of the molecule. Firstly, MOLE is trying to find the structure of Orientations of Proteins in Membranes - [OPM database](http://opm.phar.umich.edu/) ([Lomize2006](https://doi.org/10.1093/bioinformatics/btk023)). 	
 
-If the structure cannot be found in the OPM database, the MOLE continue to search the membrane region by using the MEMEMBED program [[Nugent2013](https://doi.org/10.1186/1471-2105-14-276)] which is able to predict the probable membrane region of the protein molecule. 	
+If the structure cannot be found in the OPM database, the MOLE continue to search the membrane region by using the MEMEMBED program ([Nugent2013](https://doi.org/10.1186/1471-2105-14-276)) which is able to predict the probable membrane region of the protein molecule. 	
 
 When the membrane region definition is finished, the pore endpoints are computed. The option Beta structure serves as the parameter for refinement of the membrane region prediction. The prediction of the membrane region highly depends on the secondary structure of the studied molecule. 
 
@@ -76,15 +76,15 @@ When the tunnel is computed, the set of amino acids (side chains) lining the cha
 
 * **Charge** is calculated as a sum of charged amino acid residues (ARG, LYS, HIS = +1; ASP, GLU = -1) 
 
-* **Hydropathy** is calculated as an average of the hydropathy index assigned to residues according to the method of Kyte and Doolittle [[Kyte1982](https://doi.org/10.1016/0022-2836(82)90515-0)]. 	
+* **Hydropathy** is calculated as an average of the hydropathy index assigned to residues according to the method of Kyte and Doolittle ([Kyte1982](https://doi.org/10.1016/0022-2836(82)90515-0)). 	
 
    * The hydropathy index is connected to hydrophilicity/hydrophobicity of amino acids (most hydrophilic is ARG = -4.5; most hydrophobic ILE = 4.5). 
 
-* **Hydrophobicity** is calculated as an average of normalised hydrophobicity scales [[Cid1992](https://doi.org/10.1093/protein/5.5.373)].
+* **Hydrophobicity** is calculated as an average of normalised hydrophobicity scales ([Cid1992](https://doi.org/10.1093/protein/5.5.373)).
 
    * According to the hydrophobicity value, the most hydrophilic amino acid is GLU (-1.140), and ILE (1.810) is the most hydrophobic. 	
 
-* **Polarity** is calculated as an average of amino acid polarities assigned according to the method of Zimmerman et al. [[Zimmerman1968](https://doi.org/10.1016/0022-5193(68)90069-6)]. 
+* **Polarity** is calculated as an average of amino acid polarities assigned according to the method of Zimmerman et al. ([Zimmerman1968](https://doi.org/10.1016/0022-5193(68)90069-6)). 
 
    * Polarity ranges from completely nonpolar amino acids (ALA, GLY = 0.00) through polar residues (e.g. SER = 1.67) towards charged residues (GLU = 49.90, ARG = 52.00). 	
 
@@ -96,11 +96,11 @@ When the tunnel is computed, the set of amino acids (side chains) lining the cha
 
    * LogD values range from highly lipophobic charged fragments (ASP -3.00; ARG -2.49; GLU -2.12; LYS -1.91) through polar ones (ASN -1.03; SER -0.52; GLN -0.33; THR -0.16, HIS -0.11) to sulphur-containing (CYS 0.84; MET 1.48), aliphatic (ALA 1.08; VAL 1.8; PRO 1.8; LEU 2.08; ILE 2.24) to most lipophilic aromatic residues (TYR 2.18; PHE 2.49; TRP 2.59). GLY has no sidechain fragment, so its value is set to 0. 	
 
-* **Solubility** (logS-scale) is calculated as water solubility of Cβ side-chain fragments and mainchain (0.81) at pH 7.4 via[ www.chemicalize.org](https://mole.upol.cz/www.chemicalize.org). Our estimated logS value is a unit stripped logarithm (base 10) of the solubility measured in mol/litre. It measures how well individual residues can interact with water molecules. 	
+* **Solubility** (logS-scale) is calculated as water solubility of Cβ side-chain fragments and mainchain (0.81) at pH 7.4 via [www.chemicalize.org](https://mole.upol.cz/www.chemicalize.org). Our estimated logS value is a unit stripped logarithm (base 10) of the solubility measured in mol/litre. It measures how well individual residues can interact with water molecules. 	
 
    * LogS values range from lowest solubility of aromatic residues (TRP -2.48: PHE -1.81; TYR -1.44;) followed by aliphatic (LEU -1.79; ILE -1.85; PRO -1.3; VAL -1.3; ALA 0.59) and sulphur-containing residues (MET -0.72; CYS 0.16) up to polar ones (HIS -0.2; GLN 0.13; ASN 0.54; THR 0.77; SER 1.11) whereas the most water molecules will attract charged residues (LYS 1.46; ARG 1.63; GLU 2.23; ASP 2.63). GLY has no sidechain fragment, and therefore, its value is set to 0. 	
 
-* **Mutability** is calculated as an average of the relative mutability index [[Jones1992](https://doi.org/10.1093/bioinformatics/8.3.275)]. Relative mutability is based on empirical substitution matrices between similar protein sequences. 	
+* **Mutability** is calculated as an average of the relative mutability index ([Jones1992](https://doi.org/10.1093/bioinformatics/8.3.275)). Relative mutability is based on empirical substitution matrices between similar protein sequences. 	
 
    * It is high wherever amino acid can be easily substituted for another, e.g. in the case of small polar amino acids (SER = 117, THR = 107, ASN = 104) or in the case of small aliphatic amino acids (ALA = 100, VAL = 98, ILE = 103). On the other hand, it is low when amino acid plays an important structural role, such as in the case of aromatic amino acids (TRP = 25, PHE = 51, TYR = 50) or in the case of special amino acids (CYS = 44, PRO = 58, GLY = 50). A specific example of an amino acid with low relative mutability is the most abundant amino acid /LEU = 54), which has the highest probability of mutating back to itself. 	
 
