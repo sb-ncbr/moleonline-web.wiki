@@ -19,7 +19,7 @@
 
 **Input**
 * PDB and mmCIF files
-* PDBe integration
+* [PDBe](https://www.ebi.ac.uk/pdbe/) integration
 * [PatternQuery](https://webchem.ncbr.muni.cz/Platform/PatternQuery) language support (ignore residues, start points)
 
 **Parameters of calculation**
@@ -34,7 +34,7 @@
 * Visualization of membrane region
 
 **Visualization**
-* [Mol*](https://molstar.org/ for visualization of structure
+* [Mol/* Viewer](https://molstar.org/ for visualization of structure
 * Colouring of channels based on physicochemical properties
 * Layered Channel profile with physicochemical properties and residue lists
 * Multiple layers can be selected/deselected to show average properties and a list of residues only around important areas of the channel
@@ -48,7 +48,7 @@
    * Charge, Mutability, Polarity, Hydropathy, Hydrophobicity, Lipophilicity, Water solubility
 
 **Export of results**
-* Output visualization of molecule and channel in mmCIF format
+* Output visualization of molecule and channel in CIF format
 * Export parameter for calculation of channel - JSON
 * Properties of channels - CSV, XML, JSON
 * Channel profile in PNG or SVG format
