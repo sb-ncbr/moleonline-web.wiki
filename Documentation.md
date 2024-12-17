@@ -69,8 +69,8 @@ Interactive **channel visualisation runs in Mol\***.
 
 The **channel profile** can be seen in the bottom right corner of the webpage. Two profiles can be visualised simultaneously, showing physicochemical properties along channel length (on the x-axis):
 
-* by colour filling (for more, see methods)
-   * _charge_ 			
+* by colour filling (for more, see [methods](https://github.com/sb-ncbr/moleonline-web/wiki/Methods))
+   * _charge_ 		
    * _hydrophobicity_
    * _hydropathy_	
    * _polarity_ 
