@@ -1,6 +1,6 @@
 # Bug reporting
 
-If you encounter an error or have an idea for an improvement, please send us an [email](mailto:mole@upol.cz) or open a [GitHub issue](https://github.com/sb-ncbr/moleonline-web/issues). Thank you!
+If you encounter an error or have an idea for an improvement, please send us an email: [mole@upol.cz](mailto:mole@upol.cz) or open a [GitHub issue](https://github.com/sb-ncbr/moleonline-web/issues). Thank you!
 
 # Limitations
 
