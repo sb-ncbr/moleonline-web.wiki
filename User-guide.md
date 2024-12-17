@@ -69,7 +69,7 @@ The _Load params_ is in the Compute panel's bottom right corner.
 
 
 # Visualisation
-Interactive channel visualisation runs in **Mol\***. Here, you can visualise various graphical elements, such as loaded structures or any cavities, tunnels, and pores that have been found. Additional graphical elements include the molecular surface, along with tunnel start points and tunnel exit points. Mol* allows using several representations, such as sticks, cartoons, lines, etc., to visualise the structure and the computed channels or pores. 	
+Interactive channel visualisation runs in **Mol\* Viewer**. Here, you can visualise various graphical elements, such as loaded structures or any cavities, tunnels, and pores that have been found. Additional graphical elements include the molecular surface, along with tunnel start points and tunnel exit points. Mol* allows using several representations, such as sticks, cartoons, lines, etc., to visualise the structure and the computed channels or pores. 	
 
 **Channels can be coloured** according to their physicochemical properties (see Figure 5). We significantly enhance our understanding of molecular interactions by visualising these channels based on attributes such as charge or hydrophobicity.
 
@@ -93,6 +93,6 @@ Users can view the diagram by clicking on _2DProts_ at the bottom left of the vi
 
 # Export Data
 
-Users can download the report of the computed channels or pores by clicking the _Download_ button in several formats in the upper left corner of the visualisation window. You can choose from **mmcif, Molecule, PyMol, VMD, PDB, Chimera, JSON, PDF Report** or as a complete **zip file** containing all computed data (structures, channel profiles, and physicochemical properties) 
+Users can download the report of the computed channels or pores by clicking the _Download_ button in several formats in the upper left corner of the visualisation window. You can choose from **cif, Molecule, PyMol, VMD, PDB, Chimera, JSON, PDF Report** or as a complete **zip file** containing all computed data (structures, channel profiles, and physicochemical properties) 
 
 Additionally, individual channel profiles can be downloaded by clicking the _Export_ button next to the profile and selecting either **PNG** or **SVG** format.
