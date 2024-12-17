@@ -3,7 +3,7 @@
 
 ### Q: Do you have a question?
 
-Please don’t hesitate to ask! You can reach us by [email](mailto:mole@upol.cz). 
+Please don’t hesitate to ask! You can reach us by email: [mole@upol.cz](mailto:mole@upol.cz). 
 You can also use the Help button in your session, which will directly point us to the problem at hand.
 
 
@@ -23,7 +23,7 @@ Here, we provide several tips on how some of the limitations of the implemented 
 
 * The second limitation is the use of atom-centered Voronoi mesh. It is difficult to overcome, and the real improvement is debatable. The atom-centered Voronoi mesh can be replaced, e.g., by a power diagram, which will improve precision. However, such improvement is small compared to the uncertainties associated with the chosen structures (e.g. X-ray structures with finite resolution, which is generally higher than 0.8 Å).
 
-However, we are certain that a user can face many problems trying to analyze his/her specific molecule. We are ready to help users, and we provide feedback via [email](mailto:mole@upol.cz) to resolve specific problems.
+However, we are certain that a user can face many problems trying to analyze his/her specific molecule. We are ready to help users, and we provide feedback via email: [mole@upol.cz](mailto:mole@upol.cz) to resolve specific problems.
 
 
 ### Q: I have tried to find tunnels, but I could not get any, or they do not seem relevant to my query. What should I do?
@@ -69,7 +69,7 @@ In case you are required to switch off a certain part of the structure (residues
 
 **4. There is no channel at all.**
 
-The final option, if none of the above helped. There is always a possibility that there are no reasonably sized channels in the protein conformation you provided. Drop us an [e-mail](mailto:mole@upol.cz) so we can take a look at whether or not this is the case!
+The final option, if none of the above helped. There is always a possibility that there are no reasonably sized channels in the protein conformation you provided. Drop us an email: [mole@upol.cz](mailto:mole@upol.cz) so we can take a look at whether or not this is the case!
 
 
 ### Q: I cannot detect my transmembrane pore. Or the result is unlikely to be of biological relevance.
@@ -98,4 +98,4 @@ MOLEonline enables analysis of some basic physicochemical properties - hydropath
 
 ### Q: Regarding relative mutability. Isn't any residue mutatable?
 
-Every amino acid can be mutated; however, some amino acids can be mutated more safely with respect to a protein's structure/stability/folding. The relative mutability index reflects this feature, e.g. PRO and TRP residues are typically structurally important, and their mutations often lead to unstable proteins or proteins with alternated structures. The relative mutability index which we employ is based on the analysis of the protein sequences (similar to well-known BLOSUM and PAM matrices used in sequence alignments), and it was taken from [Jones1992](http://bioinformatics.oxfordjournals.org/content/8/3/275.short).
+Every amino acid can be mutated; however, some amino acids can be mutated more safely with respect to a protein's structure/stability/folding. The relative mutability index reflects this feature, e.g. PRO and TRP residues are typically structurally important, and their mutations often lead to unstable proteins or proteins with alternated structures. The relative mutability index which we employ is based on the analysis of the protein sequences (similar to well-known BLOSUM and PAM matrices used in sequence alignments), and it was taken from [[Jones1992](http://bioinformatics.oxfordjournals.org/content/8/3/275.short)]. 
