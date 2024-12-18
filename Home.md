@@ -48,7 +48,7 @@
    * Charge, Mutability, Polarity, Hydropathy, Hydrophobicity, Lipophilicity, Water solubility
 
 **Export of results**
-* Output visualization of molecule and channel in CIF format
+* Output of visualisation of channel analysis in mmCIF format
 * Export parameter for calculation of channel - JSON
 * Properties of channels - CSV, XML, JSON
 * Channel profile in PNG or SVG format
