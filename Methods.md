@@ -64,9 +64,10 @@ The MOLEonline offers three representations of the channel/pore radius (Figure 3
 
 * **Radius** – Radius of a sphere within the channel limited by the three closest atoms
 * **Free Radius** – Radius of a sphere within the channel is limited by the three closest main chain atoms in order to allow sidechain flexibility
+* **BRadius** – Radius + RMSF calculated from B-factors of residues within individual layers
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/51f4cc1c-a1f3-49ff-809f-ac32f22c5b21" alt="radius" width="600">
+  <img src="https://github.com/user-attachments/assets/45080906-bff0-4af2-a0a6-c0756d245f72" alt="radius" width="600">
   <p>Figure 3. Detail of the channel profile.</p>
 </div>
 
