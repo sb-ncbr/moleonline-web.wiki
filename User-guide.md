@@ -8,7 +8,7 @@ The Initialisation Panel (see Figure 1) is located on the Home page, enabling th
 * **Last session** - access the previous session. Each session has a random ID assigned to ensure private access. 
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/a1632ee4-56a7-414a-bd54-db6b869d9c76" alt="moleonline_Initialisation" width="400">
+  <img src="https://github.com/user-attachments/assets/1d5144e1-b429-4dd2-b227-134f3521a93a" alt="moleonline_Initialisation" width="400">
   <p>Figure 1. Initialisation panel on the Home page</p>
 </div>
 
@@ -21,7 +21,7 @@ The Initialisation Panel (see Figure 1) is located on the Home page, enabling th
 The interface is structured with the following components. On the left, you can find a panel where switching between the Compute and Channels panels is possible. 
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/4853feca-4eaf-42cc-a3fd-d004c60155d4" alt="moleonline_result" width="1000">
+  <img src="https://github.com/user-attachments/assets/9900d907-8f7e-4da6-b66d-cce3c18bfadd" alt="moleonline_result" width="1000">
   <p>Figure 2 – MOLEonline result webpage for PDB ID 1TQN</p>
 </div>
 
