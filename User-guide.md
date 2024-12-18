@@ -93,6 +93,6 @@ Users can view the diagram by clicking on _2DProts_ at the bottom left of the vi
 
 # Export Data
 
-Users can download the report of the computed channels or pores by clicking the _Download_ button in several formats in the upper left corner of the visualisation window. You can choose from **CIF, Molecule, PyMol, VMD, PDB, Chimera, JSON, PDF Report** or as a complete **zip file** containing all computed data (structures, channel profiles, and physicochemical properties) 
+Users can download the report of the computed channels or pores by clicking the _Download_ button in several formats in the upper left corner of the visualisation window. You can choose from **mmCIF, Molecule, PyMol, VMD, PDB, Chimera, JSON, PDF Report** or as a complete **zip file** containing all computed data (structures, channel profiles, and physicochemical properties) 
 
 Additionally, individual channel profiles can be downloaded by clicking the _Export_ button next to the profile and selecting either **PNG** or **SVG** format.
