@@ -100,9 +100,9 @@ It is possible to submit your computed results to ChannelsDB for annotation. By 
 
 # Export of results
 
-### CIF format
+### mmCIF format
 
-The results of calculations can be downloaded in CIF format, which provides a detailed overview of each channel, containing various information essential for tunnel identification and analysis. It includes the ID by which the tunnel can be identified, as well as the type of tunnel (e.g. pore, path, etc.).  The calculation method and software used in the analysis, such as MOLE or Caver, are included.
+The results of calculations can be downloaded in mmCIF format, which provides a detailed overview of each channel, containing various information essential for tunnel identification and analysis. It includes the ID by which the tunnel can be identified, as well as the type of tunnel (e.g. pore, path, etc.).  The calculation method and software used in the analysis, such as MOLE or Caver, are included.
 
 Each tunnel has its own profile, which contains the XYZ coordinates defining the centre of the tunnel and its radius. Another part of the file includes the channel profile layers, which detail the individual layers of the tunnel along with their calculated physicochemical properties.
 
