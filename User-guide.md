@@ -16,18 +16,18 @@ The Initialisation Panel (see Figure 1) is located on the Home page, enabling th
 
 # Submission
 
-## MOLEonline result webpage
+## MOLEonline Computation detail webpage
 
 The interface is structured with the following components. On the left, you can find a panel where switching between the Compute and Channels panels is possible. 
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/9900d907-8f7e-4da6-b66d-cce3c18bfadd" alt="moleonline_result" width="1000">
-  <p>Figure 2 – MOLEonline result webpage for PDB ID 1TQN</p>
+  <p>Figure 2 – MOLEonline Computation detail webpage for cytochrome P450 3A4 (PDB ID 1TQN)</p>
 </div>
 
 ## Mode selection and Channel calculation parameters
 
-Users can switch the submission settings to **Pore mode** and **Channels mode** in the compute panel.
+Users can switch the submission settings to **Pore mode** and **Channels mode** in the Compute panel.
 
 * **Pore mode** focuses on detecting transmembrane pores using membrane positioning data from the [OPM database](http://opm.phar.umich.edu/) or the [MEMEMBED program](http://bioinfadmin.cs.ucl.ac.uk/downloads/memembed/). Parameters include the option to calculate pores only within the transmembrane region and settings tailored for β-barrel structures.
 
@@ -52,7 +52,7 @@ The _Submit_ button is in the Compute panel's bottom left corner.
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/d693071c-a3be-4f89-bedc-cc16cbc49258" alt="submit" width="400">
-  <p>Figure 3 – Interactive selection of start and end points via residues or XYZ coordinates. End point can be selected as a facet on the surface with Ctrl + left mouse click.</p>
+  <p>Figure 3 – Interactive selection of start and end points via residues or XYZ coordinates. The endpoint can be selected as a facet on the surface with a Ctrl + left mouse click.</p>
 </div>
 
 
@@ -78,7 +78,7 @@ Interactive channel visualisation runs in **Mol\* Viewer**. Here, you can visual
   <p>Figure 5 – The channel is displayed with colour coding based on hydrophobicity on the results webpage for PDB ID 1K4C.</p>
 </div>
 
-It is possible to visualize 2D diagrams of secondary structures within domains using **2DProts** (see Figure 6). Offered diagrams visualise the relative distance between single secondary structure elements, as well as the position of amino acids that comprise each element in the sequence of the domain. The 2D diagram contains two types of symbols that represent secondary structures:
+Visualizing 2D diagrams of secondary structures within domains is possible using **2DProts** (see Figure 6). Offered diagrams visualise the relative distance between single secondary structure elements and the position of amino acids that comprise each element in the sequence of the domain. The 2D diagram contains two types of symbols that represent secondary structures:
 
 * **Arrow**: represents a strand
 * **Bar**: represents a helix
