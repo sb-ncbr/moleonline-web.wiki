@@ -54,7 +54,7 @@ On the left, you can find a panel where switching between the _Compute_ and _Cha
 
 * Channel Advanced parameters 						
    * _Bottleneck Radius_ (default 1.2 Å) - minimum radius of the channel 		
-   * _Bottleneck Tolerance_ (default 3 Å) - maximum length of channel segment narrower than bottleneck radius. It can be used for closed channel detection
+   * _Bottleneck Tolerance_ (default 3 Å) - maximum length of channel segment narrower than bottleneck radius. It can be used for closed-channel detection
    * _Max Tunnel Similarity_ (default 0.7) - limit of similarity of tetrahedrons between channels. A longer, similar channel is discarded.
 
 
@@ -88,28 +88,28 @@ Overall results for all considered channels are also summarised in **Channels pr
 <div align="center">
   <img src="https://github.com/user-attachments/assets/48389607-6d5b-4fba-ab5b-4b4de9325510" alt="docum_profile" width="800">
   <img src="https://github.com/user-attachments/assets/0d2e7321-194d-4803-982c-f58127f302e1" alt="docum_proper" width="800">
-  <p>Figure 2 – Example of channel profile and channels properties of tunnel.</p>
+  <p>Figure 2 – Example of channel profile and tunnel properties.</p>
 </div>
 
 # Submissions
 
 Each submitted job is assigned a unique random job ID to ensure private and secure access to the results. Users can easily browse the history of their submissions by accessing the history located in the bottom left corner.
 
-Users can compare their computed channels with the annotated channels stored in the [ChannelsDB](http://ncbr.muni.cz/ChannelsDB/) database if such annotations are available. This feature provides valuable insights by allowing users to evaluate their findings against previously characterized channels.
+Users can compare their computed channels with the annotated channels stored in the [ChannelsDB 2.0](https://channelsdb2.biodata.ceitec.cz/) database if such annotations are available. This feature provides valuable insights by allowing users to evaluate their findings against previously characterized channels.
 
 
 # Export of results
 
 ### mmCIF format
 
-The results of calculations can be downloaded in mmCIF format, which provides a detailed overview of each channel, containing various information essential for tunnel identification and analysis. It includes the ID by which the tunnel can be identified, as well as the type of tunnel (e.g. pore, path, etc.).  The calculation method and software used in the analysis, such as MOLE or Caver, are included.
+The results of calculations can be downloaded in mmCIF format, which provides a detailed overview of each channel, containing various information essential for tunnel identification and analysis. It includes the ID by which the tunnel can be identified and the type of tunnel (e.g. pore, path, etc.).  The calculation method and software used in the analysis, such as MOLE or Caver, are included.
 
-Each tunnel has its own profile, which contains the XYZ coordinates defining the centre of the tunnel and its radius. Another part of the file includes the channel profile layers, which detail the individual layers of the tunnel along with their calculated physicochemical properties.
+Each tunnel has its profile, containing the XYZ coordinates defining the tunnel's centre and radius. Another part of the file includes the channel profile layers, which detail the individual layers of the tunnel along with their calculated physicochemical properties.
 
 **Results can be downloaded in other formats:**
-* channel coordinates in **PDB** format
+* Channel coordinates in **mmCIF** and **PDB** format
 * **PyMol**, **VMD**, and **Chimera** visualisation scripts
-* all information as rich **JSON** or **ZIP** (containing CSV, XML) files for further textual analysis
+* All information as rich **JSON** or **ZIP** (containing CSV, XML) files for further textual analysis
 * Channel profiles in **PNG** or **SVG** format
 * Report for individual channels can be downloaded in **PDF** format
 
