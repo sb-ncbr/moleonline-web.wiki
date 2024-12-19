@@ -80,7 +80,8 @@ The **channel profile** can be seen in the bottom right corner of the webpage. T
 
 * by y-axis value 				
    * _Radius_ - radius of maximum sphere in this layer.
-   * _Free Radius_ - channel radius to only main chains of the lining amino acids. It may represent the maximal radius given by the position of the protein backbone, which can be achieved by reconformation of the amino acid side chain aside from the channel or virtual glycine mutation. 			
+   * _Free Radius_ - channel radius to only main chains of the lining amino acids. It may represent the maximal radius given by the position of the protein backbone, which can be achieved by reconformation of the amino acid side chain aside from the channel or virtual glycine mutation. 		
+   * _BRadius_ – Radius + RMSF calculated from B-factors of residues within individual layers	
 
 Overall results for all considered channels are also summarised in **Channels properties**. Also, channels can be coloured according to their physicochemical properties.
 
@@ -96,7 +97,6 @@ Each submitted job is assigned a unique random job ID to ensure private and secu
 
 Users can compare their computed channels with the annotated channels stored in the [ChannelsDB](http://ncbr.muni.cz/ChannelsDB/) database if such annotations are available. This feature provides valuable insights by allowing users to evaluate their findings against previously characterized channels.
 
-It is possible to submit your computed results to ChannelsDB for annotation. By filling out the form available in the top panel of the page, users can share their results for possible inclusion in the database.
 
 # Export of results
 
