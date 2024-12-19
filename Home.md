@@ -54,7 +54,6 @@
 * Channel profile in PNG or SVG format
 * Output visualization to PyMOL, VMD, and Chimera
 * PDF report or within ZIP archive
-* User contributions to ChannelsDB annotations
 
 
 
