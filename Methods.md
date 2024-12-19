@@ -12,7 +12,7 @@ The computation of the tunnel is performed in several steps (see Figure 1) descr
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/55fa85ae-94f2-4085-95f5-8e3d77524f0b" alt="molde_scheme_methods" width="1000">
-  <p>Figure 1. Scheme of the channel computation by MOLE</p>
+  <p>Figure 1. Scheme of the channel computation by [MOLE 2.5](https://webchem.ncbr.muni.cz/Platform/App/Mole)</p>
 </div>
 
 ## Calculation of channels
@@ -38,7 +38,7 @@ If the structure cannot be found in the OPM database, the MOLE continue to searc
 When the membrane region definition is finished, the pore endpoints are computed. The option Beta structure serves as the parameter for refinement of the membrane region prediction. The prediction of the membrane region highly depends on the secondary structure of the studied molecule. 
 
 # 2DProts algorithm
-The computation of a 2D diagram by 2DProts can be performed using the following steps (see Figure 2). More detailed description is in [publication](https://doi.org/10.1093/bioinformatics/btab505). 
+The computation of a 2D diagram by 2DProts can be performed using the following steps (see Figure 2). More detailed description is in [2DProts publication](https://doi.org/10.1093/bioinformatics/btab505). 
 
 1. Detection and annotation of SSEs
 2. Processing of individual domains
@@ -48,12 +48,12 @@ The computation of a 2D diagram by 2DProts can be performed using the following 
    4. Placing all primary helices and sheets into the 2D diagram
    5. Adjustment of angles of primary helices and sheets in the 2D diagram
    6. Adding all secondary helices and sheets into the 2D diagram
-   7. Adjustment of secondary SSEs angles
+   7. Adjustment of secondary SSE angles
 3. Drawing 2D diagrams
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/a387244f-eb6d-43e1-83a8-bc2f045b7a9f" alt="2Dprots" width="500">
-  <p>Figure 2. Model of a) 3D structure and b) 2D diagram with PDB entry of 1ORW.</p>
+  <p>Figure 2. Model of a) 3D structure and b) 2D diagram of porcine Dipeptidyl Peptidase IV (PDB ID 1ORW).</p>
 </div>
 
 # Visualization of results
@@ -62,8 +62,8 @@ The computation of a 2D diagram by 2DProts can be performed using the following 
 
 The MOLEonline offers three representations of the channel/pore radius (Figure 3):
 
-* **Radius** – Radius of a sphere within the channel limited by the three closest atoms
-* **Free Radius** – Radius of a sphere within the channel is limited by the three closest main chain atoms in order to allow sidechain flexibility
+* **Radius** – The radius of a sphere within the channel limited by the three closest atoms
+* **Free Radius** – The radius of a sphere within the channel is limited by the three closest main chain atoms to allow sidechain flexibility
 * **BRadius** – Radius + RMSF calculated from B-factors of residues within individual layers
 
 <div align="center">
@@ -99,7 +99,7 @@ When the tunnel is computed, the set of amino acids (side chains) lining the cha
 
 * **Solubility** (logS-scale) is calculated as water solubility of Cβ side-chain fragments and mainchain (0.81) at pH 7.4 via [www.chemicalize.org](https://mole.upol.cz/www.chemicalize.org). Our estimated logS value is a unit stripped logarithm (base 10) of the solubility measured in mol/litre. It measures how well individual residues can interact with water molecules. 	
 
-   * LogS values range from lowest solubility of aromatic residues (TRP -2.48: PHE -1.81; TYR -1.44;) followed by aliphatic (LEU -1.79; ILE -1.85; PRO -1.3; VAL -1.3; ALA 0.59) and sulphur-containing residues (MET -0.72; CYS 0.16) up to polar ones (HIS -0.2; GLN 0.13; ASN 0.54; THR 0.77; SER 1.11) whereas the most water molecules will attract charged residues (LYS 1.46; ARG 1.63; GLU 2.23; ASP 2.63). GLY has no sidechain fragment, and therefore, its value is set to 0. 	
+   * LogS values range from lowest solubility of aromatic residues (TRP -2.48: PHE -1.81; TYR -1.44;) followed by aliphatic (LEU -1.79; ILE -1.85; PRO -1.3; VAL -1.3; ALA 0.59) and sulphur-containing residues (MET -0.72; CYS 0.16) up to polar ones (HIS -0.2; GLN 0.13; ASN 0.54; THR 0.77; SER 1.11) whereas the most water molecules will attract charged residues (LYS 1.46; ARG 1.63; GLU 2.23; ASP 2.63). GLY has no sidechain fragment, so its value is set to 0. 	
 
 * **Mutability** is calculated as an average of the relative mutability index ([Jones1992](https://doi.org/10.1093/bioinformatics/8.3.275)). Relative mutability is based on empirical substitution matrices between similar protein sequences. 	
 
