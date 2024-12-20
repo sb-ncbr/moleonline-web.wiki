@@ -8,7 +8,7 @@ The Initialisation Panel (see Figure 1) is located on the Home page, enabling th
 * **Last session** - access the previous session. Each session has a random ID assigned to ensure private access. 
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/1d5144e1-b429-4dd2-b227-134f3521a93a" alt="moleonline_Initialisation" width="400">
+  <img src="https://github.com/user-attachments/assets/5c8a0698-b57e-4900-85c6-cb526bd7e36a" alt="moleonline_Initialisation" width="400">
   <p>Figure 1. Initialisation panel on the Home page</p>
 </div>
 
