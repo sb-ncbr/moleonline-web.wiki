@@ -4,8 +4,7 @@ If you encounter an error or have an idea for an improvement, please send us an 
 
 # Limitations
 
-MOLEonline was designed to analyze static structures identified through X-ray, NMR or cryo-EM experiments, so it cannot directly provide any information
-about the breathing motions of detected channels. In addition, ligand passage along the channel/pore may cause significant digestive motions, which should be considered during the interpretation of results. The physicochemical properties are calculated only from amino acids lining the channel/pore, and the reported values do not cover nonstandard amino acids, cofactors and nucleic acids. MOLEonline cannot detect pores whose diameter is smaller or the same as the length due to the MOLE algorithm for cavities identification. Nevertheless, MOLEonline is able to calculate channels in structures containing up to ∼60k residues in a reasonable time.
+Despite improvements in the latest version, MOLEonline has certain inherent limitations. Calculations are performed by an API server that processes tasks sequentially, meaning users may experience longer wait times under high load. For a single computation, proteins with up to 60,000 residues are manageable. The 3D visualisation runs in the client’s browser, so channel colouring may take longer on older hardware. Pore calculations using the Memembed software for membrane orientation prediction are not deterministic, potentially yielding slightly different results across multiple runs. Finally, MOLEonline cannot generate mmCIF data if the input is in the deprecated PDB format.
 
 
 # Browser compatibility
