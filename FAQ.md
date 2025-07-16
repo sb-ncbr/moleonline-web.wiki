@@ -3,12 +3,16 @@
 
 ### Q: Do you have a question?
 
-Please don’t hesitate to ask! You can reach us by email: [mole@upol.cz](mailto:mole@upol.cz). 
+Please don't hesitate to ask! You can reach us by email: [mole@upol.cz](mailto:mole@upol.cz). 
 
 
 ### Q: I am a first-time user. What do I do to find channels in my structure?
 
 First, briefly skim through the documentation, as this will give you a better idea of who this service is meant for and how you can make the best of it. To begin, try automatically detecting starting points (just press submit). This might give you a clue where there are channels in your structure, and then you can select those closest to the site of your interest (i.e. active site, cofactors, etc.) or try to select endpoints of the pore by clicking on the molecular surface. Alternatively, you can load any channels deposited in the [ChannelsDB 2.0](https://channelsdb2.biodata.ceitec.cz/).
+
+### Q: Are results from MOLEonline free to use?
+
+Certainly! The results of MOLEonline are licensed under the CC BY 4.0 licence, so as long as you attribute MOLEonline, you are free to use them in any way you like.
 
 
 # Tunnel detection
@@ -18,11 +22,11 @@ First, briefly skim through the documentation, as this will give you a better id
 
 Here, we provide several tips on how some of the implemented algorithms' limitations could also be overcome.
 
-* The first limitation is that the tunnel is shown only as balls of maximum size along the centerline. This limitation can be overcome when starting points are put along the channel to find whether there are bulges along the central line. However, the centerline provides a good measure of where the channels are localized in the structure.
+* The first limitation is that the tunnel is shown only as balls of maximum size along the centerline. This limitation can be overcome when starting points are put along the channel to find whether there are bulges along the central line. However, the centerline provides a good measure of where the channels are localised in the structure.
 
 * The second limitation is the use of atom-centered Voronoi mesh. It isn't easy to overcome, and the real improvement is debatable. The atom-centered Voronoi mesh can be replaced, e.g., by a power diagram, which will improve precision. However, such improvement is small compared to the uncertainties associated with the chosen structures (e.g. X-ray structures with finite resolution, generally higher than 0.8 Å).
 
-However, we are certain that a user can face many problems trying to analyze his/her specific molecule. We are ready to help users and provide feedback via email: [mole@upol.cz](mailto:mole@upol.cz) to resolve specific problems.
+However, we are certain that a user can face many problems trying to analyse his/her specific molecule. We are ready to help users and provide feedback via email: [mole@upol.cz](mailto:mole@upol.cz) to resolve specific problems.
 
 
 ### Q: I have tried to find tunnels, but I could not get any, or they do not seem relevant to my query. What do you think I should do?
@@ -92,7 +96,7 @@ When the channel is too narrow in a certain part, it sometimes helps to lower th
 
 ### Q: It is unclear whether reporting the averages of some channel properties will be that useful.
 
-MOLEonline enables analysis of some basic physicochemical properties - hydropathy, hydrophobicity, polarity, lipophilicity, solubility and mutability, lipophilicity (logP and logD), water solubility (logS-like scale of channel-lining residues). This is a step forward in channel analysis. Still, we are certain that it will take some time to optimize the analysis of these features and to understand their biological relevance fully. Considering all the pros and cons, we decided to keep this functionality in the current version to enable “experiments” with this feature for a broad scientific community.
+MOLEonline enables analysis of some basic physicochemical properties - hydropathy, hydrophobicity, polarity, lipophilicity, solubility and mutability, lipophilicity (logP and logD), water solubility (logS-like scale of channel-lining residues). This is a step forward in channel analysis. Still, we are certain that it will take some time to optimise the analysis of these features and to understand their biological relevance fully. Considering all the pros and cons, we decided to keep this functionality in the current version to enable “experiments” with this feature for a broad scientific community.
 
 
 ### Q: Regarding relative mutability. Isn't any residue mutatable?
