@@ -33,7 +33,7 @@ Pores are calculated differently than channels in the classical MOLE computation
 
 The pore computation starts with defining the membrane region of the molecule. Firstly, MOLE is trying to find the structure of Orientations of Proteins in Membranes - [OPM database](http://opm.phar.umich.edu/) ([Lomize2006](https://doi.org/10.1093/bioinformatics/btk023)). 	
 
-If the structure cannot be found in the OPM database, the MOLE continue to search the membrane region by using the MEMEMBED program ([Nugent2013](https://doi.org/10.1186/1471-2105-14-276)) which is able to predict the probable membrane region of the protein molecule. 	
+If the structure cannot be found in the OPM database, the MOLE continue to search the membrane region by using the MEMEMBED program ([Nugent2013](https://doi.org/10.1186/1471-2105-14-276)) which is able to predict the probable membrane region of the protein molecule. Pore calculations using the MEMEMBED software for membrane orientation prediction are not deterministic, potentially yielding slightly different results across multiple runs. 	
 
 When the membrane region definition is finished, the pore endpoints are computed. The option Beta structure serves as the parameter for refinement of the membrane region prediction. The prediction of the membrane region highly depends on the secondary structure of the studied molecule. 
 
