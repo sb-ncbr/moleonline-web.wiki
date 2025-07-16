@@ -13,7 +13,7 @@ about the breathing motions of detected channels. In addition, ligand passage al
 | OS      | Version      | Chrome | Firefox | Edge | Safari |
 |---------|--------------|--------|---------|------|--------|
 | Linux   | Fedora 42    |   ✓    |    ✓   |  N/A |   N/A  |
-| Windows | Windows 10   |   ✓    |    ✓   |  ✓   |   N/A  |
+| Windows | Windows 11   |   ✓    |    ✓   |  ✓   |   N/A  |
 | MacOS   | Big Sur 11.6 |        |         |  X   |        |
 
 
