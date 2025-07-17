@@ -106,6 +106,8 @@ The results of calculations can be downloaded in mmCIF format, which provides a 
 
 Each tunnel has its profile, containing the XYZ coordinates defining the tunnel's centre and radius. Another part of the file includes the channel profile layers, which detail the individual layers of the tunnel along with their calculated physicochemical properties.
 
+The complete reference can be found in the mmCIF extension dictionary: [https://sb-ncbr.github.io/tunnels-schema/mmcif_tunnels_v10.dic](https://sb-ncbr.github.io/tunnels-schema/mmcif_tunnels_v10.dic)
+
 **Results can be downloaded in other formats:**
 * Channel coordinates in **mmCIF** and **PDB** format
 * **PyMol**, **VMD**, and **Chimera** visualisation scripts
