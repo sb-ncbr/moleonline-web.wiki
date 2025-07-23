@@ -96,3 +96,83 @@ Users can view the diagram by clicking on _2DProts_ at the bottom left of the vi
 Users can download the report of the computed channels or pores by clicking the _Download_ button in several formats in the upper left corner of the visualisation window. You can choose from **Molecule (cif), PyMol, VMD, PDB, Chimera, JSON, PDF Report** or as a complete **zip file** containing all computed data (structures, channel profiles, and physicochemical properties) 
 
 Additionally, individual channel profiles can be downloaded by clicking the _Export_ button next to the profile and selecting either **PNG** or **SVG** format.
+
+
+# MOLEonline Usage Examples
+
+We have created a comprehensive step-by-step guide to showcase the diverse functionalities of MOLEonline with two usage examples.
+
+
+## I. Visualisation of the membrane pore
+### Pentameric ligand-gated ion channels with PDB ID 6hzw
+
+To load a structure into MOLEonline, use the initialisation panel located on the homepage.
+
+<div align="center">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/6ff4ddd2-9e69-4ac7-8e7d-52d8de18d5fc" />
+</div>
+
+Once the structure is loaded into MOLEonline, switch to pore mode (marked in red) in the left panel and click "submit" (marked in red). 
+
+<div align="center">
+<img width="940" height="448" alt="image" src="https://github.com/user-attachments/assets/de9572f1-b3ab-4570-a241-555b03ca5010" />
+</div>
+
+After the computation is complete, the structure with the pore will be visualised by Mol* in the centre. The submission and computed pore options will be available in the left panel. Click on the pore in the visualised structure to display the channel profile and properties.
+
+<div align="center">
+<img width="940" height="448" alt="image" src="https://github.com/user-attachments/assets/503cfac5-a80e-4cf8-b339-0ec4596b2541" />
+</div>
+
+To change the colour of the visualised pore based on its properties, click the box next to "Colour the channel in Mol*" (marked in red).
+
+<div align="center">
+<img width="940" height="448" alt="image" src="https://github.com/user-attachments/assets/243f70b5-2b27-441d-b1c9-b0de12c35650" />
+</div>
+
+To change the colour of the visualised pore in submissions in the left panel. Click on the square situated to the right of the tunnel's name (marked in red). 
+
+<div align="center">
+<img width="940" height="448" alt="image" src="https://github.com/user-attachments/assets/b521e3ba-bac9-454a-9901-5c56b56ae885" />
+</div>
+
+To change the background colour, select the Mol* settings icon (marked in red) on the right side of the screen. 
+
+<div align="center">
+<img width="940" height="448" alt="image" src="https://github.com/user-attachments/assets/b4d259b6-60a9-4eee-a657-3339606e7b78" />
+</div>
+
+You can also modify the visualisation of the structure using the Mol* Viewer, which is accessible via the icon located on the right side of the screen (marked in red). This allows you to adjust various settings, such as the colour and type of visualisation for the structure.
+
+<div align="center">
+<img width="940" height="448" alt="image" src="https://github.com/user-attachments/assets/c39926e7-b0ce-4a79-8549-f2e062670232" />
+</div>
+
+## II. Visualisation of the secondary structure
+### Cytochrome P450 2C8 with PDB ID 2nnj
+
+To load a structure into MOLEonline, use the initialisation panel located on the homepage.
+
+<div align="center">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/758f0ae2-dc79-48ba-b9b8-2c3183bd8970" />
+</div>
+
+Once the structure is loaded into MOLEonline, click the "2DProts" button (marked in red) on the right side of the interface to begin the computation. This will trigger the processing of your structure, generating a 2D representation. 
+
+<div align="center">
+<img width="940" height="448" alt="image" src="https://github.com/user-attachments/assets/093e340d-640f-4647-845f-46abf325e874" />
+</div>
+
+Click to start computing icon. The computation may take a few moments, depending on the complexity of the structure.
+
+<div align="center">
+<img width="940" height="448" alt="image" src="https://github.com/user-attachments/assets/99410032-aca1-4d8d-a5c6-509a034b8a98" />
+</div>
+
+Once the computation is complete, the resulting 2DProts visualisation will be available for viewing, or you can download the generated 2DProts as an SVG file (marked in red).
+
+<div align="center">
+<img width="940" height="448" alt="image" src="https://github.com/user-attachments/assets/102a2988-8301-408a-b78c-0c1b4e34953d" />
+</div>
+
+
