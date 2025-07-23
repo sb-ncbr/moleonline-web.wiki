@@ -9,6 +9,8 @@ The Initialisation Panel (see Figure 1) is located on the Home page, enabling th
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/5c8a0698-b57e-4900-85c6-cb526bd7e36a" alt="moleonline_Initialisation" width="400">
+
+
   <p>Figure 1. Initialisation panel on the Home page</p>
 </div>
 
@@ -21,8 +23,8 @@ The Initialisation Panel (see Figure 1) is located on the Home page, enabling th
 The interface is structured with the following components. On the left, you can find a panel where switching between the Compute and Channels panels is possible. 
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/9900d907-8f7e-4da6-b66d-cce3c18bfadd" alt="moleonline_result" width="1000">
-  <p>Figure 2 – MOLEonline Computation detail webpage for cytochrome P450 3A4 (PDB ID 1TQN)</p>
+  <img src="https://github.com/user-attachments/assets/462122d1-7fd3-4dfb-b7ab-66ced0527943"  alt="moleonline_result" width="1000">
+  <p>Figure 2 – MOLEonline Computation detail webpage of resting state of proline utilization A (PDB ID 4nm9)</p>
 </div>
 
 ## Mode selection and Channel calculation parameters
